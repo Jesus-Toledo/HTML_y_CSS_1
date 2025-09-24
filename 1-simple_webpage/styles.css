@@ -1,0 +1,39 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fdfdfd;
+    color: #222;
+    font-family: "Alan Sans", sans-serif ;
+}
+.container {
+    margin: auto;
+    max-width: 900px;
+    overflow: auto;
+    padding: 0 20px;
+    line-height: 1.5;
+
+    & h1 {
+        text-align: center;
+        padding: 15px;
+    }
+
+    & img {
+        height: 350px;
+        display: block;
+        margin: 0 auto;
+        padding: 15px;
+    }
+    
+    & footer {
+        padding: 10px;
+        text-align: center;
+    }
+}
+
+
